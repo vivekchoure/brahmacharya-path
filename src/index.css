@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles for Brahmacharya Tracker */
+body {
+  @apply font-serif text-deepBrown bg-day-gradient;
+  background-attachment: fixed;
+  transition: background 0.6s ease-in-out, color 0.6s ease-in-out;
+}
+
+.dark body {
+  @apply text-cream;
+  background: radial-gradient(circle at top, #1E3A8A, #0f172a 70%);
+  background-attachment: fixed;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  @apply font-sanskrit text-saffron dark:text-golden;
+}
+
+/* Links */
+a {
+  @apply text-chakraBlue dark:text-lotusPink hover:text-golden transition-colors;
+}
+
+/* Underline nav link animation */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #FFD700;
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
