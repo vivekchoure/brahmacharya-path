@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/brahmacharya-path/static/css/main.7b306427.css",
+    "main.js": "/brahmacharya-path/static/js/main.275e349e.js",
+    "index.html": "/brahmacharya-path/index.html",
+    "main.7b306427.css.map": "/brahmacharya-path/static/css/main.7b306427.css.map",
+    "main.275e349e.js.map": "/brahmacharya-path/static/js/main.275e349e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7b306427.css",
+    "static/js/main.275e349e.js"
+  ]
+}
